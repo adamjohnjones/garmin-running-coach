@@ -7,7 +7,7 @@ Goal: faster 10K, target 49:30 to 50:30. 5K around 24:00. 10K time trial in week
 - Tue: club run 10 km, steady (quality 1)
 - Wed: optional easy run, 4 to 5 km, plus strength
 - Thu: club run 7 km, hard (quality 2)
-- Sat: easy run with strides
+- Sat: easy run
 - Sun: long run, easy (steady finish from week 5)
 - Strength 3 to 4 times a week, never heavy lower body the day before a quality session or the long run
 
@@ -20,7 +20,6 @@ Goal: faster 10K, target 49:30 to 50:30. 5K around 24:00. 10K time trial in week
 | 10K | about 5:09 | |
 | 5K | about 5:00 | |
 | Intervals | 4:45 to 4:55 | |
-| Strides | about 4:35 | |
 
 ## Blocks
 | Week | Starts | Phase | Target km |
