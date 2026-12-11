@@ -1,0 +1,4 @@
+# Real Garmin data and personal files stay local. Publish sample data only.
+athlete-data/
+*.fit
+*.private.json
