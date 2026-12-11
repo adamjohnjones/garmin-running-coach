@@ -2,6 +2,8 @@
 
 A 12-week 10K training plan built with Claude from Garmin Connect data, scheduled on the watch as structured workouts, plus a dashboard that tracks runs against the plan.
 
+**Live demo: https://adamjohnjones.github.io/garmin-running-coach/**
+
 **All data in this repo is sample data.** The real Garmin data stays local in `athlete-data/`, which is git-ignored.
 
 ## What is here
